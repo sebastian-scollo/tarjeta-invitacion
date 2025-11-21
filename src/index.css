@@ -1,0 +1,23 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@import url('https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400;600&family=Playfair+Display:wght@400;700&display=swap');
+@import "slick-carousel/slick/slick.css";
+@import "slick-carousel/slick/slick-theme.css";
+
+@font-face {
+  font-family: 'MiFuente';
+  src: url('./fonts/Jurassic_Park.ttf') format('truetype');
+  font-weight: normal;
+  font-style: normal;
+}
+
+body {
+  @apply bg-rosaSuave text-gray-800;
+  font-family: 'Playfair Display', serif;
+}
+
+.titulo-invitacion {
+  font-family: 'MiFuente', cursive;
+}
